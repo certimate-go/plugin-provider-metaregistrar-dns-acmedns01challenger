@@ -1,0 +1,6 @@
+{
+  "plugin.metaregistrar-dns.name": "Metaregistrar",
+  "plugin.metaregistrar-dns.description": "通过 Metaregistrar 完成 ACME DNS-01 验证。",
+  "plugin.metaregistrar-dns.access.apiToken": "API 令牌",
+  "plugin.metaregistrar-dns.config.httpTimeout": "HTTP 超时"
+}

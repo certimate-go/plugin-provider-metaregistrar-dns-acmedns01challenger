@@ -1,0 +1,6 @@
+{
+  "plugin.metaregistrar-dns.name": "Metaregistrar",
+  "plugin.metaregistrar-dns.description": "ACME DNS-01 via Metaregistrar.",
+  "plugin.metaregistrar-dns.access.apiToken": "The API token",
+  "plugin.metaregistrar-dns.config.httpTimeout": "API request timeout in seconds"
+}
